@@ -1,0 +1,12 @@
+{
+  "name": "class-flow-campus-portal",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Vijaya College attendance and coursework portal",
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "start": "node server.js"
+  }
+}
